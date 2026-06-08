@@ -1,0 +1,45 @@
+# Terraform
+*.tfstate
+*.tfstate.*
+terraform.tfstate*
+crash.log
+*.tfvars
+!terraform.tfvars.example
+
+# Terraform lock file (optional - usually committed)
+.terraform.lock.hcl
+
+# Terraform directories
+.terraform/
+**/.terraform/
+
+# Logs
+*.log
+
+# Environment variables
+.env
+*.env
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Backend credentials (never commit)
+backend.tfvars
+azure-credentials.json
+
+# Application specific
+*.zip
+*.tar.gz
+install-app.sh.bak
+
+# Temporary files
+temp/
+tmp/
